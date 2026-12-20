@@ -1,1 +1,108 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Paste your Google Search Console verification meta tag below: -->
+  <!-- <meta name="google-site-verification" content="PASTE_YOUR_VERIFICATION_CODE_HERE" /> -->
+  <title>Kuttaby — Kuttab Management App</title>
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #ffffff;
+      padding: 3.5rem 1.5rem;
+      text-align: center;
+    }
+    header h1 { font-size: 2.25rem; margin-bottom: 0.5rem; }
+    header p { max-width: 680px; margin: 0 auto; font-size: 1.05rem; opacity: 0.95; }
+    main { max-width: 880px; margin: 2rem auto; padding: 0 1.25rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 { color: var(--primary-dark); font-size: 1.35rem; margin-bottom: 0.85rem; }
+    ul { padding-left: 1.25rem; color: var(--muted); }
+    li { margin-bottom: 0.5rem; }
+    .rtl { direction: rtl; text-align: right; font-family: "Segoe UI", Tahoma, Arial, sans-serif; }
+    .rtl ul { padding-left: 0; padding-right: 1.25rem; }
+    .btn {
+      display: inline-block;
+      margin-top: 1rem;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 0.7rem 1.3rem;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    .btn:hover { background: var(--primary-dark); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 2rem 1rem 3rem;
+    }
+    footer a { color: var(--primary); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kuttaby</h1>
+    <p>An offline-first Android management assistant designed for Quran Kuttab teachers to organize students, families, schedules, subscriptions, and private cloud backups.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>About Kuttaby</h2>
+      <p style="color: var(--muted); margin-bottom: 1rem;">
+        <strong>Kuttaby</strong> (Android package: <code>com.kuttaby.app</code>) helps teachers run their Quran memorization circles efficiently from a single mobile device without needing a constant internet connection.
+      </p>
+      <ul>
+        <li><strong>Students &amp; Families:</strong> Manage student profiles, link siblings across different schedules, and track family records.</li>
+        <li><strong>Flexible Schedules &amp; Subscriptions:</strong> Configure custom study sessions, payment plans, partial payments, exemptions, and monthly summaries.</li>
+        <li><strong>Optional Progress &amp; Attendance:</strong> Record quick notes, optional educational evaluations, attendance sessions, and Khatmah/Ijazah achievements.</li>
+        <li><strong>Private Google Drive Backup:</strong> Optionally connect your Google account to automatically back up and restore your Kuttaby database inside your own private Google Drive app data folder (<code>drive.appdata</code>).</li>
+      </ul>
+      <a class="btn" href="privacy.html">Read Privacy Policy</a>
+    </section>
+
+    <section class="card rtl">
+      <h2>عن تطبيق كُتّابي (Kuttaby)</h2>
+      <p style="color: var(--muted); margin-bottom: 1rem;">
+        تطبيق <strong>Kuttaby (كُتّابي)</strong> هو مساعد إداري يعمل بدون إنترنت لمشايخ الكتاتيب وحلقات تحفيظ القرآن الكريم، لتنظيم بيانات الطلاب والعائلات والمواعيد والاشتراكات الشهرية بسهولة وأمان.
+      </p>
+      <ul>
+        <li>إدارة المواعيد والطلاب وربط الإخوات والعائلات تحت ولي أمر واحد.</li>
+        <li>إدارة أنظمة الدفع والاشتراكات الشهرية والدفعات الجزئية والإعفاءات والمصاريف.</li>
+        <li>متابعة اختيارية للحضور والملاحظات وتمييز الخاتمين والمجازين بالرواية.</li>
+        <li>نسخ احتياطي اختياري وآمن على مساحة Google Drive الخاصة بالمستخدم فقط عبر مجلد التطبيق المخفي.</li>
+      </ul>
+      <a class="btn" href="privacy.html">سياسة الخصوصية (Privacy Policy)</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Kuttaby &middot; <a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+</body>
+</html>
